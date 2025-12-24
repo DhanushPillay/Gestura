@@ -1,0 +1,10 @@
+
+# Data
+data/
+*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
